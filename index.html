@@ -1,0 +1,17 @@
+<script>
+(function () {
+  var start = Date.now();
+
+  // Try to open the app
+  window.location.href =
+    "intent://#Intent;" +
+    "package=com.shexa.permissionmanager;" +
+    "action=android.intent.action.MAIN;" +
+    "category=android.intent.category.LAUNCHER;" +
+    "end";
+
+  // If app does not open, Play Store will handle fallback automatically
+})();
+</script>
+
+
